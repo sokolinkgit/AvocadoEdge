@@ -1,0 +1,357 @@
+
+/* =========================================================
+   v2 MASTERPIECE UPGRADES: Live Hero Stage, Pro Simulator,
+   Floating Call + WhatsApp Stack, Strict Mobile Fit
+   ========================================================= */
+
+html, body {
+  max-width: 100%;
+  overflow-x: hidden;
+}
+
+main, section, .container {
+  max-width: 100%;
+}
+
+/* --- Hero Live Extraction Stage --- */
+.hero-live-stage {
+  background: linear-gradient(160deg, #0D241A 0%, #163A2A 55%, #0F2B1F 100%);
+  border: 1px solid rgba(229, 184, 75, 0.35);
+  border-radius: 24px;
+  padding: 1.35rem;
+  box-shadow: 0 28px 64px rgba(9, 25, 18, 0.32), inset 0 1px 0 rgba(255, 255, 255, 0.12);
+  color: #FAF8F0;
+  overflow: hidden;
+  width: 100%;
+}
+
+.stage-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+  margin-bottom: 0.85rem;
+}
+
+.stage-status {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  color: #38D39F;
+}
+
+.pulse-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #38D39F;
+  box-shadow: 0 0 0 0 rgba(56, 211, 159, 0.7);
+  animation: pulseRing 1.8s infinite;
+}
+
+@keyframes pulseRing {
+  0% { box-shadow: 0 0 0 0 rgba(56, 211, 159, 0.7); }
+  70% { box-shadow: 0 0 0 10px rgba(56, 211, 159, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(56, 211, 159, 0); }
+}
+
+.stage-chip {
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: #0D241A;
+  background: linear-gradient(135deg, #F6D87A, #C89B3C);
+  padding: 0.25rem 0.7rem;
+  border-radius: 999px;
+}
+
+.stage-body {
+  background: rgba(6, 18, 12, 0.45);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 16px;
+  padding: 0.75rem;
+  margin-bottom: 1rem;
+}
+
+.flow-svg {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* Flowing Avocado Oil Animations */
+.oil-stream-line {
+  stroke-dasharray: 18 10;
+  animation: oilFlow 1.4s linear infinite;
+}
+
+@keyframes oilFlow {
+  to { stroke-dashoffset: -28; }
+}
+
+.oil-drop {
+  animation: dropFall 1.8s ease-in infinite;
+}
+.oil-drop.d2 { animation-delay: 0.6s; }
+.oil-drop.d3 { animation-delay: 1.2s; }
+
+@keyframes dropFall {
+  0% { transform: translateY(0); opacity: 1; }
+  85% { transform: translateY(96px); opacity: 0.9; }
+  100% { transform: translateY(102px); opacity: 0; }
+}
+
+.profit-line {
+  stroke-dasharray: 460;
+  stroke-dashoffset: 460;
+  animation: drawProfit 3.6s ease-in-out infinite;
+}
+
+@keyframes drawProfit {
+  0% { stroke-dashoffset: 460; opacity: 0.7; }
+  55% { stroke-dashoffset: 0; opacity: 1; }
+  88% { stroke-dashoffset: 0; opacity: 1; }
+  100% { stroke-dashoffset: 460; opacity: 0.5; }
+}
+
+.profit-dot {
+  animation: dotPulse 1.8s ease-in-out infinite;
+  transform-origin: 394px 52px;
+}
+
+@keyframes dotPulse {
+  0%, 100% { r: 6; }
+  50% { r: 8.5; }
+}
+
+.flask-oil {
+  animation: flaskPulse 2.4s ease-in-out infinite;
+  transform-origin: 42px 42px;
+}
+
+@keyframes flaskPulse {
+  0%, 100% { transform: scaleY(0.9); }
+  50% { transform: scaleY(1.1); }
+}
+
+.stage-metrics {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.65rem;
+}
+
+.stage-kpi {
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 12px;
+  padding: 0.75rem 0.6rem;
+  text-align: center;
+}
+
+.stage-kpi span {
+  display: block;
+  font-size: 0.68rem;
+  color: rgba(250, 248, 240, 0.68);
+  margin-bottom: 0.2rem;
+}
+
+.stage-kpi strong {
+  font-family: var(--font-serif);
+  font-size: 1.35rem;
+  color: #FFFFFF;
+  font-weight: 700;
+}
+
+.stage-kpi.gold {
+  background: rgba(229, 184, 75, 0.16);
+  border-color: rgba(229, 184, 75, 0.45);
+}
+
+.stage-kpi.gold strong {
+  color: #F6D87A;
+}
+
+/* --- Upgraded Luxury Simulator Dashboard --- */
+.simulator-section {
+  background:
+    radial-gradient(800px 420px at 15% 15%, rgba(229, 184, 75, 0.14), transparent 60%),
+    radial-gradient(700px 420px at 85% 85%, rgba(56, 211, 159, 0.12), transparent 60%),
+    linear-gradient(155deg, #091B13 0%, #123325 55%, #0B2218 100%) !important;
+}
+
+.sim-shell {
+  background: rgba(11, 31, 22, 0.72) !important;
+  border: 1px solid rgba(229, 184, 75, 0.28) !important;
+  box-shadow: 0 30px 70px rgba(0, 0, 0, 0.35) !important;
+}
+
+.sim-controls {
+  background: linear-gradient(180deg, #133526 0%, #0E271C 100%) !important;
+  color: #FAF8F0 !important;
+  border: 1px solid rgba(255, 255, 255, 0.1) !important;
+}
+
+.sim-control-head h3 {
+  color: #F6D87A !important;
+}
+
+.sim-reset {
+  border-color: rgba(246, 216, 122, 0.35) !important;
+  color: #F6D87A !important;
+  background: rgba(246, 216, 122, 0.08) !important;
+}
+
+.sim-reset:hover {
+  background: rgba(246, 216, 122, 0.2) !important;
+  color: #fff !important;
+}
+
+.control-group label {
+  color: rgba(250, 248, 240, 0.92) !important;
+}
+
+.control-value {
+  background: rgba(229, 184, 75, 0.2) !important;
+  color: #F6D87A !important;
+  border: 1px solid rgba(229, 184, 75, 0.38);
+}
+
+.range-hints {
+  color: rgba(250, 248, 240, 0.52) !important;
+}
+
+.control-group input[type="range"] {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 7px;
+  border-radius: 999px;
+  background: linear-gradient(90deg, #38D39F 0%, #E5B84B 100%);
+  outline: none;
+  margin: 0.35rem 0;
+}
+
+.control-group input[type="range"]::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: #F6D87A;
+  border: 3px solid #0B1F16;
+  box-shadow: 0 0 0 3px rgba(246, 216, 122, 0.25);
+  cursor: pointer;
+}
+
+.control-group input[type="number"] {
+  background: rgba(6, 18, 12, 0.55) !important;
+  border: 1px solid rgba(255, 255, 255, 0.16) !important;
+  color: #FFFFFF !important;
+}
+
+.control-group input[type="number"]:focus {
+  border-color: #F6D87A !important;
+  box-shadow: 0 0 0 3px rgba(246, 216, 122, 0.15);
+}
+
+.sim-footnote {
+  color: rgba(250, 248, 240, 0.6) !important;
+  border-top-color: rgba(255, 255, 255, 0.12) !important;
+}
+
+.sim-footnote code {
+  color: #9EE8BE;
+}
+
+/* --- Floating Action Button Stack (Call + WhatsApp) --- */
+.fab-stack {
+  position: fixed;
+  right: 18px;
+  bottom: 18px;
+  z-index: 120;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.fab-btn {
+  width: 54px;
+  height: 54px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  box-shadow: 0 10px 26px rgba(0, 0, 0, 0.28);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.fab-btn:hover {
+  transform: translateY(-2px) scale(1.06);
+}
+
+.fab-call {
+  background: linear-gradient(135deg, #E5B84B, #B88725);
+  color: #0B1F16;
+  border: 2px solid rgba(255, 255, 255, 0.45);
+}
+
+.fab-whatsapp {
+  position: static !important;
+  background: linear-gradient(135deg, #25D366, #18A84E);
+}
+
+/* --- Strict Mobile Dashboard Optimization --- */
+@media (max-width: 768px) {
+  .container {
+    width: 94%;
+  }
+  .hero-live-stage {
+    padding: 1rem;
+    border-radius: 18px;
+  }
+  .stage-metrics {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 0.45rem;
+  }
+  .stage-kpi {
+    padding: 0.55rem 0.35rem;
+  }
+  .stage-kpi strong {
+    font-size: 1.05rem;
+  }
+  .sim-shell {
+    padding: 1rem !important;
+    gap: 1.1rem !important;
+  }
+  .sim-controls {
+    padding: 1.2rem !important;
+  }
+  .kpi-grid {
+    grid-template-columns: repeat(2, 1fr) !important;
+    gap: 0.65rem !important;
+  }
+  .kpi-card {
+    padding: 0.9rem !important;
+  }
+  .kpi-card strong {
+    font-size: 1.45rem !important;
+  }
+  .sim-actions {
+    flex-direction: column;
+  }
+  .sim-actions .btn {
+    width: 100%;
+  }
+  .fab-stack {
+    right: 14px;
+    bottom: 14px;
+    gap: 10px;
+  }
+  .fab-btn {
+    width: 48px;
+    height: 48px;
+  }
+}
