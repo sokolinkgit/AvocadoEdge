@@ -396,7 +396,7 @@
       const item = btn.dataset.enroll;
       const waMsg = encodeURIComponent(`Hello Esther, I am interested in enrolling / licensing: ${item} via AvocadoEdge.`);
       openModal(item, `
-        <p>Thank you for your interest in <strong>${item}</strong>. To confirm availability, payment options (M-Pesa, card, or bank transfer), and onboarding details, connect directly with Esther below.</p>
+        <p>Thank you for your interest in <strong>${item}</strong>. To confirm availability, payment options (M-Pesa, card, or bank transfer), and onboarding details, connect directly with Esther Wangari below.</p>
         <div style="display:flex;gap:0.85rem;flex-wrap:wrap;margin-top:1.25rem;">
           <a href="https://wa.me/${WHATSAPP_NUMBER}?text=${waMsg}" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Continue on WhatsApp</a>
           <a href="tel:0710535303" class="btn btn-outline">Call ${DISPLAY_PHONE}</a>
@@ -419,7 +419,7 @@
       const topic = document.getElementById('cTopic').value;
       const message = document.getElementById('cMessage').value.trim();
 
-      const text = `Hello Esther,\n\nName: ${name}${org ? ` (${org})` : ''}\nEmail: ${email}\nTopic: ${topic}\n\nMessage:\n${message}`;
+      const text = `Hello Esther Wangari,\n\nName: ${name}${org ? ` (${org})` : ''}\nEmail: ${email}\nTopic: ${topic}\n\nMessage:\n${message}`;
       const url = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(text)}`;
       window.open(url, '_blank', 'noopener,noreferrer');
       if (formNote) {
