@@ -427,27 +427,4 @@
       }
     });
   }
-  // =========================================================
-  // Hero Auto-Simulation Ticker (synced with flowing oil SVG)
-  // =========================================================
-  const heroDM = document.getElementById('heroLiveDM');
-  const heroOil = document.getElementById('heroLiveOil');
-  const heroMargin = document.getElementById('heroLiveMargin');
-  const heroTag = document.getElementById('heroProfitTag');
-  if (heroDM && heroOil && heroMargin && heroTag) {
-    const frames = [
-      { dm: '22.5%', oil: '1,140 L', margin: '+28.4% Margin', profit: '+$8,410' },
-      { dm: '24.8%', oil: '1,345 L', margin: '+36.2% Margin', profit: '+$11,640' },
-      { dm: '26.5%', oil: '1,490 L', margin: '+42.8% Margin', profit: '+$14,820' },
-      { dm: '28.2%', oil: '1,635 L', margin: '+48.1% Margin', profit: '+$17,950' }
-    ];
-    let i = 0;
-    setInterval(() => {
-      i = (i + 1) % frames.length;
-      heroDM.textContent = frames[i].dm;
-      heroOil.textContent = frames[i].oil;
-      heroMargin.textContent = frames[i].margin;
-      heroTag.textContent = frames[i].profit;
-    }, 1800);
-  }
 })();
