@@ -98,97 +98,64 @@
         </div>
 
         <div class="hero-visual reveal">
-          <div class="hero-live-stage" aria-label="Live animated avocado oil extraction and rising profit simulation">
-            <div class="stage-header">
+          <div class="hero-cinema-card" aria-label="Live avocado oil recovery and profit telemetry showcase">
+            <img src="assets/hero-avocado-oil.jpg" alt="Golden-green extra virgin avocado oil being poured beside fresh Hass avocados" class="cinema-bg" />
+            <div class="cinema-scrim" aria-hidden="true"></div>
+            <div class="cinema-gold-shimmer" aria-hidden="true"></div>
+
+            <!-- Top Floating Badge -->
+            <div class="cinema-top-bar">
               <div class="stage-status">
                 <span class="pulse-dot"></span>
-                <span>LIVE EXTRACTION SIMULATION</span>
+                <span>LIVE YIELD TELEMETRY</span>
               </div>
               <span class="stage-chip">Dry Matter Matters™</span>
             </div>
 
-            <div class="stage-body">
-              <!-- Animated SVG: Avocado -> Flowing Golden Oil -> Rising Profit Curve -->
-              <svg class="flow-svg" viewBox="0 0 420 280" role="img" aria-label="Golden avocado oil flowing from halved avocado while profit graph rises">
-                <defs>
-                  <linearGradient id="oilStream" x1="0" y1="0" x2="0" y2="1">
-                    <stop offset="0%" stop-color="#F6D87A"/>
-                    <stop offset="50%" stop-color="#C89B3C"/>
-                    <stop offset="100%" stop-color="#7EA64B"/>
-                  </linearGradient>
-                  <linearGradient id="avoSkin" x1="0" y1="0" x2="1" y2="1">
-                    <stop offset="0%" stop-color="#1E4D36"/>
-                    <stop offset="100%" stop-color="#0E261A"/>
-                  </linearGradient>
-                  <linearGradient id="avoFlesh" x1="0" y1="0" x2="0" y2="1">
-                    <stop offset="0%" stop-color="#C8DF6B"/>
-                    <stop offset="100%" stop-color="#699A3B"/>
-                  </linearGradient>
-                  <linearGradient id="profitFill" x1="0" y1="0" x2="0" y2="1">
-                    <stop offset="0%" stop-color="#38D39F" stop-opacity="0.45"/>
-                    <stop offset="100%" stop-color="#38D39F" stop-opacity="0.02"/>
-                  </linearGradient>
-                  <filter id="softGlow" x="-20%" y="-20%" width="140%" height="140%">
-                    <feGaussianBlur stdDeviation="4" result="blur"/>
-                    <feMerge>
-                      <feMergeNode in="blur"/>
-                      <feMergeNode in="SourceGraphic"/>
-                    </feMerge>
-                  </filter>
-                </defs>
-
-                <!-- Background subtle grid -->
-                <g stroke="rgba(255,255,255,0.06)" stroke-width="1">
-                  <line x1="160" y1="50" x2="400" y2="50"/>
-                  <line x1="160" y1="100" x2="400" y2="100"/>
-                  <line x1="160" y1="150" x2="400" y2="150"/>
-                  <line x1="160" y1="200" x2="400" y2="200"/>
-                </g>
-
-                <!-- Tilted Avocado Illustration (Left) -->
-                <g transform="translate(82,82) rotate(-18)">
-                  <ellipse cx="0" cy="0" rx="52" ry="68" fill="url(#avoSkin)" stroke="#E5B84B" stroke-width="2"/>
-                  <ellipse cx="0" cy="4" rx="41" ry="56" fill="url(#avoFlesh)"/>
-                  <ellipse cx="0" cy="20" rx="20" ry="24" fill="#6E4423"/>
-                  <ellipse cx="-6" cy="13" rx="6" ry="8" fill="#A06B3E" opacity="0.6"/>
-                </g>
-
-                <!-- Flowing Oil Stream & Animated Drops -->
-                <path class="oil-stream-line" d="M104 128 C108 160, 108 188, 108 228" fill="none" stroke="url(#oilStream)" stroke-width="8" stroke-linecap="round"/>
-                <circle class="oil-drop d1" cx="108" cy="135" r="5" fill="#F6D87A"/>
-                <circle class="oil-drop d2" cx="108" cy="135" r="4.5" fill="#D4E86A"/>
-                <circle class="oil-drop d3" cx="108" cy="135" r="4" fill="#E5B84B"/>
-
-                <!-- Collection Flask / Vessel -->
-                <g transform="translate(66,214)">
-                  <rect x="0" y="0" width="84" height="46" rx="12" fill="rgba(255,255,255,0.06)" stroke="rgba(246,216,122,0.55)" stroke-width="1.8"/>
-                  <rect class="flask-oil" x="4" y="18" width="76" height="24" rx="8" fill="url(#oilStream)" opacity="0.92"/>
-                  <text x="42" y="34" text-anchor="middle" fill="#0E261A" font-size="10" font-weight="800" font-family="Inter, sans-serif">EVOO</text>
-                </g>
-
-                <!-- Rising Profit Graph (Right) -->
-                <g>
-                  <path class="profit-area" d="M168 214 L204 196 L242 182 L280 150 L318 124 L356 84 L394 52 L394 214 Z" fill="url(#profitFill)"/>
-                  <path class="profit-line" d="M168 214 L204 196 L242 182 L280 150 L318 124 L356 84 L394 52" fill="none" stroke="#38D39F" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" filter="url(#softGlow)"/>
-                  <circle class="profit-dot" cx="394" cy="52" r="6" fill="#F6D87A" stroke="#0B1F16" stroke-width="2.5"/>
-                  <text x="168" y="34" fill="rgba(255,255,255,0.65)" font-size="10" font-weight="600" letter-spacing="1">PROFIT TRAJECTORY</text>
-                  <text x="394" y="34" text-anchor="end" fill="#38D39F" font-size="12" font-weight="700" id="heroProfitTag">+$14,820</text>
-                </g>
-              </svg>
-            </div>
-
-            <div class="stage-metrics">
-              <div class="stage-kpi">
-                <span>Live Dry Matter</span>
-                <strong id="heroLiveDM">26.5%</strong>
+            <!-- Bottom Glassmorphic Profit Curve HUD -->
+            <div class="cinema-hud">
+              <div class="hud-head">
+                <div>
+                  <span class="hud-eyebrow">Net Batch Profit Trajectory</span>
+                  <strong class="hud-profit" id="heroProfitTag">+$14,820</strong>
+                </div>
+                <span class="hud-pill" id="heroLiveMargin">+42.8% Margin</span>
               </div>
-              <div class="stage-kpi">
-                <span>Oil Recovered</span>
-                <strong id="heroLiveOil">1,490 L</strong>
+
+              <div class="hud-chart-wrap">
+                <svg class="hud-spline" viewBox="0 0 360 96" preserveAspectRatio="none" role="img" aria-label="Smooth rising profit curve">
+                  <defs>
+                    <linearGradient id="hudGrad" x1="0" y1="0" x2="0" y2="1">
+                      <stop offset="0%" stop-color="#38D39F" stop-opacity="0.45"/>
+                      <stop offset="100%" stop-color="#38D39F" stop-opacity="0.0"/>
+                    </linearGradient>
+                    <linearGradient id="hudStroke" x1="0" y1="0" x2="1" y2="0">
+                      <stop offset="0%" stop-color="#E5B84B"/>
+                      <stop offset="55%" stop-color="#9EE8BE"/>
+                      <stop offset="100%" stop-color="#38D39F"/>
+                    </linearGradient>
+                  </defs>
+                  <line x1="0" y1="30" x2="360" y2="30" stroke="rgba(255,255,255,0.08)" stroke-dasharray="3 5"/>
+                  <line x1="0" y1="62" x2="360" y2="62" stroke="rgba(255,255,255,0.08)" stroke-dasharray="3 5"/>
+                  <path d="M0 84 C55 80, 95 66, 145 58 C195 50, 235 34, 285 24 C318 17, 340 12, 360 8 L360 96 L0 96 Z" fill="url(#hudGrad)"/>
+                  <path class="hud-line-anim" d="M0 84 C55 80, 95 66, 145 58 C195 50, 235 34, 285 24 C318 17, 340 12, 360 8" fill="none" stroke="url(#hudStroke)" stroke-width="3" stroke-linecap="round"/>
+                  <circle class="hud-glow-dot" cx="356" cy="9" r="5" fill="#F6D87A" stroke="#091B13" stroke-width="2"/>
+                </svg>
               </div>
-              <div class="stage-kpi gold">
-                <span>Net Margin</span>
-                <strong id="heroLiveMargin">+42.8%</strong>
+
+              <div class="hud-metrics">
+                <div class="hud-stat">
+                  <span>Dry Matter</span>
+                  <strong id="heroLiveDM">26.5%</strong>
+                </div>
+                <div class="hud-stat">
+                  <span>Oil Recovered</span>
+                  <strong id="heroLiveOil">1,490 L</strong>
+                </div>
+                <div class="hud-stat">
+                  <span>Efficiency</span>
+                  <strong>84.0%</strong>
+                </div>
               </div>
             </div>
           </div>

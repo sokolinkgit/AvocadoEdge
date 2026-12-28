@@ -13,6 +13,202 @@ main, section, .container {
   max-width: 100%;
 }
 
+/* --- Cinematic Photorealistic Hero Card + Glassmorphic Telemetry HUD --- */
+.hero-cinema-card {
+  position: relative;
+  border-radius: 26px;
+  overflow: hidden;
+  min-height: 490px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 1.25rem;
+  border: 1px solid rgba(229, 184, 75, 0.42);
+  box-shadow: 0 32px 72px rgba(9, 25, 18, 0.34), inset 0 1px 0 rgba(255, 255, 255, 0.25);
+  background: #0B1F16;
+}
+
+.cinema-bg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transform: scale(1.04);
+  animation: kenBurns 18s ease-in-out infinite alternate;
+  z-index: 0;
+}
+
+@keyframes kenBurns {
+  0% { transform: scale(1.03) translate(0, 0); }
+  100% { transform: scale(1.12) translate(-1.5%, -1.2%); }
+}
+
+.cinema-scrim {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background:
+    linear-gradient(180deg, rgba(8, 22, 16, 0.55) 0%, rgba(8, 22, 16, 0.12) 40%, rgba(8, 22, 16, 0.88) 100%);
+  pointer-events: none;
+}
+
+.cinema-gold-shimmer {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background: linear-gradient(115deg, transparent 35%, rgba(246, 216, 122, 0.14) 50%, transparent 65%);
+  background-size: 250% 100%;
+  animation: goldSheen 6s ease-in-out infinite;
+  pointer-events: none;
+}
+
+@keyframes goldSheen {
+  0% { background-position: 200% 0; }
+  100% { background-position: -100% 0; }
+}
+
+.cinema-top-bar {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.6rem;
+  flex-wrap: wrap;
+}
+
+.cinema-top-bar .stage-status {
+  background: rgba(8, 22, 16, 0.65);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(56, 211, 159, 0.35);
+  padding: 0.35rem 0.78rem;
+  border-radius: 999px;
+}
+
+.cinema-hud {
+  position: relative;
+  z-index: 2;
+  background: rgba(9, 25, 18, 0.72);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  border-radius: 18px;
+  padding: 1.1rem 1.2rem;
+  color: #FAF8F0;
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.32);
+}
+
+.hud-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 0.75rem;
+  margin-bottom: 0.55rem;
+}
+
+.hud-eyebrow {
+  display: block;
+  font-size: 0.68rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: rgba(250, 248, 240, 0.68);
+}
+
+.hud-profit {
+  font-family: var(--font-sans);
+  font-size: 1.75rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: #FFFFFF;
+  font-variant-numeric: tabular-nums;
+  line-height: 1.15;
+}
+
+.hud-pill {
+  font-size: 0.74rem;
+  font-weight: 700;
+  color: #091B13;
+  background: #38D39F;
+  padding: 0.28rem 0.7rem;
+  border-radius: 999px;
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+
+.hud-chart-wrap {
+  margin: 0.25rem 0 0.75rem;
+}
+
+.hud-spline {
+  width: 100%;
+  height: 82px;
+  display: block;
+  overflow: visible;
+}
+
+.hud-line-anim {
+  stroke-dasharray: 460;
+  stroke-dashoffset: 460;
+  animation: drawHud 3.2s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+}
+
+@keyframes drawHud {
+  0% { stroke-dashoffset: 460; }
+  55% { stroke-dashoffset: 0; }
+  90% { stroke-dashoffset: 0; }
+  100% { stroke-dashoffset: 460; }
+}
+
+.hud-glow-dot {
+  filter: drop-shadow(0 0 8px rgba(246, 216, 122, 0.9));
+  animation: hudDot 1.6s ease-in-out infinite;
+}
+
+@keyframes hudDot {
+  0%, 100% { r: 5; }
+  50% { r: 7.5; }
+}
+
+.hud-metrics {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.6rem;
+  padding-top: 0.75rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.hud-stat span {
+  display: block;
+  font-size: 0.68rem;
+  color: rgba(250, 248, 240, 0.62);
+}
+
+.hud-stat strong {
+  font-size: 1rem;
+  font-weight: 700;
+  color: #F6D87A;
+  font-variant-numeric: tabular-nums;
+}
+
+@media (max-width: 768px) {
+  .hero-cinema-card {
+    min-height: 410px;
+    padding: 0.9rem;
+    border-radius: 20px;
+  }
+  .cinema-hud {
+    padding: 0.9rem 0.95rem;
+  }
+  .hud-profit {
+    font-size: 1.4rem;
+  }
+  .hud-stat strong {
+    font-size: 0.88rem;
+  }
+}
+
 /* --- Hero Live Extraction Stage --- */
 .hero-live-stage {
   background: linear-gradient(160deg, #0D241A 0%, #163A2A 55%, #0F2B1F 100%);
